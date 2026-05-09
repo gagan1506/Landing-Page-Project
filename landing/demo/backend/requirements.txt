@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pandas
+numpy
+python-dateutil
+sqlalchemy
+passlib[bcrypt]
+scikit-learn
